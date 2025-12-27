@@ -1,0 +1,62 @@
+:root{
+    --font-1st: "PT Sans", sans-serif;
+    --font-2nd: "Poppins", sans-serif;
+    --clr-1:  #fc0;
+    --clr-2: #353535;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1,h2,h3,h4,h5,h6,ul,ol,p,span{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: var(--font-2nd);
+    color: var(--clr-2);
+}
+
+a{
+    text-decoration: none;
+}
+
+li{
+    list-style: none;
+}
+
+
+
+
+
+
+#menu a{
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 200%;
+    color: var(--clr-2);
+    padding: 18px 40px 5px;
+    border-bottom: 1px solid transparent;
+}
+
+#menu .active{
+    border-color: var(--clr-2);
+}
+
+#menu a:hover{
+    border-color: var(--clr-2);
+}
+
+
+@media (min-width:320px) and (max-width: 575px) {   
+   #menu a{
+    border: none;
+   }
+   #menu .active{
+    color: var(--clr-1);
+   }
+   
+}
